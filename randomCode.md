@@ -1,4 +1,4 @@
-# randomCode
+# Funcion
 
 ```js
 randomCode(num);
