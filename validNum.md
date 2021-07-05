@@ -1,4 +1,4 @@
-# validNum
+# Funcion
 
 ```js
 validNum(n);
