@@ -10,11 +10,14 @@ Nos permite crear una barra de prograso.
 
 __Parámetros__
 
-1. `total`: El porcentaje maximo de la barra. {number}
-2. `current`: El estado de carga de la barra. {number}
-3. `size`: Tamaño de la barra. (Opcional) *por defecto 10* {number}
-4. `line`: Simbolo de la linea de la barra. (Opcional) *por defecto □* {string}
-5. `slider`: Simbolo deslizador de la barra. (Opcional) *por defecto ■* {string}
+|Orden|Nombre del parametro|     Type|    Default|Necesario|                         Descripción|
+|-----|--------------|     ----|    :-----:|           ----|--------------------------------|
+|1    |total|            Entero|         No|             Si|   Determina el porcentaje de la barra.|
+|2    |current|            Entero|         No|           Si|    Determina el prograso de la barra.|
+|3    |size|            Entero|         10|              No|   Determina la longitud de la barra.|
+|4    |line|             String|    ▬ & □|               No|    Determina la parte estatica de la barra|
+|5    |slider|           String|   🔘 & ■|               No|    Determina la parte progresiva de la barra.|
+
 
 __Salida__
 
