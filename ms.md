@@ -1,4 +1,4 @@
-# ms
+## Funcion
 
 ```js
 ms(num, operador);
