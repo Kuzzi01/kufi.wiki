@@ -1,4 +1,4 @@
-# validURL
+# Funcion
 
 ```js
 validURL(str);
