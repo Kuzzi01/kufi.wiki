@@ -1,5 +1,4 @@
-# validMail
-
+# Funcion
 ```js
 validMail(str);
 ```
